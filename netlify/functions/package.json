@@ -1,0 +1,10 @@
+
+{
+  "name": "edu-ai-netlify-functions",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Dependencies for Edu AI serverless functions.",
+  "dependencies": {
+    "@google/genai": "^1.28.0"
+  }
+}
